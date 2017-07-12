@@ -14,5 +14,3 @@
 | git fetch                        | Копирует работу с удаленного репозитория на локальную копию         |
 | git merge origin/master          | Сливает origin/master в локальную ветку                             |
 | git push origin branch_name      | Продвигает локальную ветку в удаленный origin                       |
-| https://git-scm.com/book/ru/v1/  | The entire Pro Git book на русском                                  |
-
