@@ -32,6 +32,7 @@ True
 [y for x in data for y in x]
 
 Альтернативные, но более длинные варианты (спасибо monolithed): 
+
 import itertools
 data = [[1, 2, 3], [4, 5, 6]]
 list(itertools.chain.from_iterable(data))
