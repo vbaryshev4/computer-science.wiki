@@ -1,0 +1,1 @@
+https://pythonworld.ru/samouchitel-python
